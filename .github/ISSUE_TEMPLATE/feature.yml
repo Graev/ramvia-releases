@@ -1,0 +1,19 @@
+name: Feature request · Предложение
+description: Describe your workflow and the improvement · Что хочется упростить
+title: "[Idea] "
+body:
+  - type: markdown
+    attributes:
+      value: "This issue is public. Use sample data. Обращение публично. Используйте вымышленные данные."
+  - type: textarea
+    id: problem
+    attributes:
+      label: What are you trying to do? · Какую задачу решаете?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed behavior · Как это должно работать
+    validations:
+      required: true
